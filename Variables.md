@@ -3,13 +3,13 @@ It's possible to use variables inside JSON files with the syntax `${variablename
 |       Name       |               Description                   |         Example       |
 |:-----------------|---------------------------------------------|----------------------:|
 | env              | Environment variables (equals to `vim.env`) | `${env.HOME}`         |
-| sep              | Operating system's path separator           | `${sep}`              |
-| os_name          | Operating system's name (in lowercase)      | `${os_name}`          |
+| sep              | Operating system path separator             | `${sep}`              |
+| os_name          | Operating system name (in lowercase)        | `${os_name}`          |
 | user_home        | Operating system user's HOME folder         | `${user_home}`        |
 | number_of_cores  | Number of CPU cores                         | `${number_of_cores}`  |
 | workspace_folder | Workspace root folder                       | `${workspace_folder}` |
 | workspace_name   | Workspace name (folder name is used)        | `${workspace_name}`   |
 | cwd              | NeoVim working directory                    | `${cwd}`              |
-| state            | Workspace's state (see config.json)         | `${state.myvar}`      |
+| state            | Workspace state (see config.json)           | `${state.myvar}`      |
 | ws               | Workspace variables (see variables.json)    | `${ws.myvar}`         |
 | globals          | Automaton builtin variables (see globals)   | `${globals.gvar}`     |
