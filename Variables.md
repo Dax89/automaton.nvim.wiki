@@ -12,4 +12,4 @@ It's possible to use variables inside JSON files with the syntax `${variablename
 | cwd              | NeoVim working directory                    | `${cwd}`              |
 | state            | Workspace's state (see config.json)         | `${state.myvar}`      |
 | ws               | Workspace variables (see variables.json)    | `${ws.myvar}`         |
-| globals          | Automaton builtins variable (see globals)   | `${globals.gvar}`     |
+| globals          | Automaton builtin variables (see globals)   | `${globals.gvar}`     |
