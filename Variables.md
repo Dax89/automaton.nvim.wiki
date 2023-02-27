@@ -1,4 +1,6 @@
-It's possible to use variables inside JSON files with the syntax `${variablename}`, here is the list of the supported ones:
+It's possible to use variables inside JSON files with the syntax `${variablename}`, here is a list of the supported ones:
+
+## Variables
 
 |       Name       |               Description                   |         Example       |
 |:-----------------|---------------------------------------------|----------------------:|
