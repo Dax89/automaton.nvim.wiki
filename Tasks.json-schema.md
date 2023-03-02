@@ -1,4 +1,4 @@
-`tasks.json` is similar to VSCode, see the general idea [here](https://code.visualstudio.com/docs/editor/tasks)
+# "tasks.json" schema
 
 ```json5
 {
