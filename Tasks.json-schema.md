@@ -8,6 +8,7 @@
       {
           name: "My Task", // Task name
           type: "shell|process", // Execute process from shell or directly
+          default: true|false,  // Default task configuration
 
           // "command" can be set in various ways
           // 1)
