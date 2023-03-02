@@ -1,5 +1,3 @@
-# Config.json schema
-
 `config.json` provides workspace related configurations.<br>
 
 ```json5
