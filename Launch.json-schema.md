@@ -1,5 +1,3 @@
-# "launch.json" schema
-
 ```json5
 {
     version: "1.0.0", 
