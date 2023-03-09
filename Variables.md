@@ -4,6 +4,7 @@ It's possible to use variables inside JSON files with the syntax `${variablename
 
 |       Name       |               Description                        |         Example       |
 |:-----------------|--------------------------------------------------|----------------------:|
+| VERSION          | Current schema version                           | `${VERSION}`          |
 | env              | Environment variables (equals to `vim.env`)      | `${env.HOME}`         |
 | sep              | Operating system path separator                  | `${sep}`              |
 | file             | The current opened file (full path)              | `${file}`             |
