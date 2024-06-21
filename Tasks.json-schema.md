@@ -23,7 +23,7 @@
           ],
 
           // OS Specific command
-          "osname": { // vim.loop.os_uname().sysname:lower(): "windows", "linux", etc
+          "osname": { // "windows", "linux", etc
               command: "ls", // See 'command' schema above
           },
 
