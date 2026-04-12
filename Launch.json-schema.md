@@ -5,7 +5,6 @@
     configurations: [
       {
           name: "My Launch", // Launch name
-          type: "shell|process", // Execute as shell or process
           program: "${workspace_folder}/my_executable",
           cwd: "${workspace_folder}",
           depends: ["My Task"], // Execute task "My Task" before "My Launch"
