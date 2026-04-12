@@ -1,7 +1,6 @@
 ```lua
 {
-    debug = false,
-    saveall = true,
+    save_all = true,
     ignore_ft = { },
     integrations = {
         luasnip = false,
