@@ -9,6 +9,7 @@
           cwd: "${workspace_folder}",
           depends: ["My Task"], // Execute task "My Task" before "My Launch"
           default: true|false,  // Default launch configuration
+          hidden: true|false,   // Hide configuration from list
 
           // DAP Configuration (optional)
           type: "cppdpg", // Equals to 'dap.adapters.[key]' from your DAP config
