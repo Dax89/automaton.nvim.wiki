@@ -34,6 +34,14 @@
           type: "shell",
           command: "ls",
           cwd: "${workspace_dir}" // ${...} will be replaced with its value before execution
+      },
+      {
+          name: "Precursor Task",
+          hidden: true // hide pure dependency from list of tasks
+      },
+      {
+          name: "User Visible Task",
+          depends: ["Precursor Task"]
       }
     ]
 }
